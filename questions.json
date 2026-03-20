@@ -1,0 +1,5 @@
+[
+    {"q": "What is the result of 2 + 2 in Python?", "options": ["3", "4", "5"], "a": "4"},
+    {"q": "Which keyword is used for classes?", "options": ["def", "class", "obj"], "a": "class"},
+    {"q": "Is Python an OOP language?", "options": ["Yes", "No"], "a": "Yes"}
+]
